@@ -7,6 +7,7 @@ This code was from my PhD analysis to measure the FL structure function of the P
 * Added 96 ntuple files. Running 96 data with default steering card success. 
 * Tried running 96/97 analysis. This will rerun for all steering cards. However a segmentation fault. Invalid memory reference error was shown on st961_2
 * Added -fcheck=all -g to compiler options. This found in index out of bound error in lumitilt96 (fixed) and the segmentation fault was determined to be in isr_cuts96 in filling histogram 510 with MC electron energy.
+* This happens even when I repeat the first, successful, cards file. Which suggests something is wrong with clearing up nutples between runs
 
 ## 2022-01-24
 * First functional update to the code since Oct 2000. As part of refactoring to run on Linux instead of Windows/Visual Fortran, the steering cards are now loaded from a cards/ subdirectory instead of from the executable directory.

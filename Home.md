@@ -3,6 +3,9 @@ Welcome to the ZEUS-Analysis wiki!
 This code was from my PhD analysis to measure the FL structure function of the Proton using Initial State Radiative events. My main interest in this is getting it to run on current (2022) hardware.
 
 # Updates
+## 2022-02-22
+* Fix bug when running multiple batches getting Segmentation fault on second batch. We need to free up histograms in the terminate module using `call hedelet(0)`
+
 ## 2022-02-07
 * Added 96 ntuple files. Running 96 data with default steering card success. 
 * Tried running 96/97 analysis. This will rerun for all steering cards. However a segmentation fault. Invalid memory reference error was shown on st961_2

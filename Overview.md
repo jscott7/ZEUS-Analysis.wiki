@@ -1,0 +1,2 @@
+# Performance on new hardware
+When I ran this code back in 2000 the full 96/97 analysis for all systematic cuts took around 18 hours. I started the batch at 5pm and it finished at around 11am the following day. On a with an 11th Gen i7 processor, 16GB Ram SSD the batch took 1760 seconds or 29 minutes.

@@ -3,6 +3,9 @@ Welcome to the ZEUS-Analysis wiki!
 This code was from my PhD analysis to measure the FL structure function of the Proton using Initial State Radiative events. My main interest in this is getting it to run on current (2022) hardware.
 
 # Updates
+## 2022-04-11
+* Started fixing inconsistent indentation. This came from the old Microsoft/DEC Visual Fortran IDE
+
 ## 2022-03-08
 * Cleanup Makefile and add flag descriptions
 * Analysis of -O compiler optimisation flag

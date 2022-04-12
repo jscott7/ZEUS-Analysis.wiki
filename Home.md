@@ -3,6 +3,9 @@ Welcome to the ZEUS-Analysis wiki!
 This code was from my PhD analysis to measure the FL structure function of the Proton using Initial State Radiative events. My main interest in this is getting it to run on current (2022) hardware.
 
 # Updates
+## 2022-04-12
+* Add data_preparation code. This is the EAZE job that loaded the event data from tape store and performed initial filtering and generation of Ntuple files. These files were then used as input into the FL analysis job.
+
 ## 2022-04-11
 * Started fixing inconsistent indentation. This came from the old Microsoft/DEC Visual Fortran IDE
 
